@@ -9,8 +9,8 @@ import {
   FaMarkdown,
   FaIdBadge,
   FaLock,
-  FaImage,
-  FaAlignLeft,
+  // FaImage,
+  // FaAlignLeft,
   FaBookOpen,
 } from "react-icons/fa";
 import Hamburger from "./Hamburger";
@@ -24,8 +24,8 @@ const tools = [
   { name: "Hash Generator", icon: <FaKey /> },
   { name: "Color Converter", icon: <FaPalette /> },
   { name: "Markdown Previewer", icon: <FaMarkdown /> },
-  { name: "Background Remover", icon: <FaImage /> },
-  { name: "AI Summarizer", icon: <FaAlignLeft /> },
+  // { name: "Background Remover", icon: <FaImage /> },
+  // { name: "AI Summarizer", icon: <FaAlignLeft /> },
 ];
 
 const ToolBar = ({ onSelectTool, activeTool }) => {
